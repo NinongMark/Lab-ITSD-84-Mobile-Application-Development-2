@@ -1,0 +1,3 @@
+- [x] Remove the "Change Picture" button and related code from lib/screens/profile_dashboard.dart
+- [x] Remove the image_picker dependency from pubspec.yaml
+- [x] Test the app to ensure it runs without issues
